@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: liquibase
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/vlad_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+#
+#  # Настройки Liquibase
+#  liquibase:
+#    enabled: true  # включить Liquibase (по умолчанию true)
+#    change-log: classpath:db/changelog/db.changelog-master.yaml  # путь к главному changelog-файлу
+#    default-schema: vlad_db  # схема/БД, где будут создаваться таблицы (опционально)
+#    liquibase-schema: vlad_db  # где создать служебную таблицу DATABASECHANGELOG (опционально)
+#    drop-first: false  # НИКОГДА не используй true на проде! (только для тестов)
+#    contexts: # можно указать контексты по умолчанию
+#      - dev
+#    parameters: # параметры для подстановки в changelog
+#      myapp.tablePrefix: "app_"
+#
+## Логирование (чтобы видеть, что делает Liquibase)
+#logging:
+#  level:
+#    liquibase: DEBUG  # покажет выполняемые SQL-запросы
+#    org.springframework.jdbc: DEBUG  # покажет работу с БД
